@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cash Finance - Relatórios</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Biblioteca de ícones (lupa) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+  <!-- Biblioteca de gráficos -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+  <header>
+    <nav>
+      <a href="#">Início</a>
+      <a href="#" class="ativo">Relatórios</a>
+      <a href="#">Meus Cartões</a>
+      <a href="#">Metas</a>
+      <a href="#">Limite de Gastos</a>
+    </nav>
+
+    <div class="busca">
+      <input type="text" placeholder="Pesquisar..." />
+      <i class="fa fa-search"></i>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="card">
+      <h2>Relatório Orçado x Realizado</h2>
+      <canvas id="graficoBarras"></canvas>
+      <p id="textoBarras">
+        Aqui será exibido o relatório com a comparação entre o valor orçado e o valor gasto pelo usuário,
+        com base nas categorias cadastradas. 
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Relatório de Categoria</h2>
+      <canvas id="graficoPizza"></canvas>
+      <p id="textoPizza">
+        Este gráfico mostra a distribuição dos gastos reais do usuário, organizados por categoria.
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Desenvolvido por <strong>Isabella Martins</strong> — Projeto Cash Finance</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

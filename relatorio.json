@@ -1,0 +1,31 @@
+{
+  "paginaRelatorio": {
+    "periodo": "Outubro de 2023",
+    "totalOrcado": 2000.00,
+    "totalGasto": 1800.00,
+    "diferencaTotal": -200.00,
+    "porcentagemEconomiaTotal": 10.00,
+    "graficoBarras": {
+      "titulo": "Comparação: Orçado vs. Gasto por Categoria",
+      "descricao": "Gráfico mostrando valores orçados (azul) e gastos reais (laranja).",
+      "dados": [
+        { "categoria": "Alimentação", "orcado": 600, "gasto": 500 },
+        { "categoria": "Lazer", "orcado": 400, "gasto": 300 },
+        { "categoria": "Contas", "orcado": 800, "gasto": 700 },
+        { "categoria": "Transporte", "orcado": 200, "gasto": 300 }
+      ]
+    },
+    "graficoPizza": {
+      "titulo": "Distribuição de Gastos por Categoria",
+      "dados": [
+        { "categoria": "Alimentação", "gasto": 500 },
+        { "categoria": "Lazer", "gasto": 300 },
+        { "categoria": "Contas", "gasto": 700 },
+        { "categoria": "Transporte", "gasto": 300 }
+      ]
+    },
+    "descricaoGeral": {
+      "texto": "No mês de Outubro de 2023, você economizou R$ 200,00 (10%). Alimentação, Lazer e Contas ficaram abaixo da meta, enquanto Transporte excedeu o planejado."
+    }
+  }
+}
